@@ -1,0 +1,106 @@
+<html>
+<head>
+    <meta charset='utf-8'>
+    <title> Exercise 50</title>
+</head>
+<body>
+    <style>
+        body {
+            background-color: #86f7fb;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+    </style>
+    <div style="text-align: center;">
+        <img src="image/DeLong.jpg" alt="Exercise 50 Image" style="width: 400px; height: 100px;; border: 2px solid #333;">
+    </div>
+    <div style="width: 750px; margin: 20px auto 0 auto; text-align: left;">
+        <h1 style="color: #000000; margin-bottom: 5px;">Travel Expense Report</h1>
+        <hr style="border: 1px solid #f08f10; width: 750px; margin: 0;">
+    </div>
+    <form >
+        <table align="center" border="0" cellpadding="5" style="width: 750px; border-collapse: collapse;">
+    <tr>
+        <td align="left" style="width: 150px;">1. First Name:</td>
+        <td style="width: 200px;"><input type="text" name="firstName" style="width: 100%;"></td>
+        <td align="left" style="width: 100px; padding-left: 10px;">Last Name:</td>
+        <td><input type="text" name="lastName" style="width: 100%;"></td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">2. SocialSecurity Number:</td>
+        <td colspan="3"><input type="text" name="addr1" style="width: 100%;"></td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">3. Department:</td>
+        <td colspan="3">
+             <select name="Department" style="width: 175px;">
+                <option>Accounting</option>
+                <option>Printing</option>
+                <option>Legal</option>
+            </select>
+        </td>
+    </tr>
+    <tr>
+        <td align="left" style="width: 150px;">4. Describe the purpose of the trip:</td>
+        <td colspan="3" style="white-space: nowrap;">
+             <textarea name="Purpose" rows="6" style="width: 100%;"></textarea>
+        </td>
+    </tr>
+    <tr>
+                <td colspan="4">
+                    <p>5. Itemize your travel expenses</p>
+                    <table border="1" class="expense-table" >
+                        <tr>
+                            <th width="20%">Date</th>
+                            <th width="40%">Description</th>
+                            <th width="20%">Category</th>
+                            <th width="20%">Amount</th>
+                        </tr>
+
+                        <tr>
+                            <td><input type="text" placeholder="mm/dd/yy" style="width: 100%;"></td>
+                            <td><input type="text" style="width: 100%;"></td>
+                            <td>
+                                <select style="width: 100%;">
+                                    <option>Meal</option>
+                                    <option>Lodging</option>
+                                    <option>Transport</option>
+                                </select>
+                            </td>
+                            <td><input type="text" style="width: 100%;"></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" style="width: 100%;"></td>
+                            <td><input type="text" style="width: 100%;"></td>
+                            <td><select style="width: 100%;"><option>Meal</option></select></td>
+                            <td><input type="text" style="width: 100%;"></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" style="width: 100%;"></td>
+                            <td><input type="text" style="width: 100%;"></td>
+                            <td><select style="width: 100%;"><option>Meal</option></select></td>
+                            <td><input type="text" style="width: 100%;"></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        <tr>
+             <td align="left" style="width: 150px;">6. Have you submitted your receipt?</td>
+                <td colspan="3">
+                    <input type="radio" name="receipt" value="Yes"> Yes
+                    <input type="radio" name="receipt" value="No" checked> No
+                </td>
+        </tr>
+        <tr>
+        <td colspan="4" align="left" style="padding-top: 20px;">
+            <input type="button" value="Submit Travel Expenses" onclick="alert('Submission successful!')">
+            <input type="reset" value="Reset">
+        </td>
+    
+    </table>
+    </form>
+   <p style="width: 750px; margin: 10px auto; font-size: 14px;">
+        Questions? Contact Debbie Larson in Accounting (ext. 2150).
+    </p>
+</body>
+</html>
